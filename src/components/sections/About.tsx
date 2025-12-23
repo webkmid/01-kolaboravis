@@ -3,15 +3,18 @@ import {
   astra,
   blu,
   bolde,
+  CameraAlt,
   century,
   clickMedia,
   gococo,
   kemenkes,
   lockerwear,
   metamorphosys,
+  MilitaryTech,
   olbas,
   ot,
   panama,
+  PeopleAlt,
   predikt,
   snickers,
   sukiya,
@@ -41,7 +44,7 @@ export default function About() {
 
   return (
     <section
-      className="py-20 px-6 border-b border-gray-100 bg-linear-to-t from-[#040928] to-[#1A2274]"
+      className="py-20 px-6  bg-linear-to-t from-[#040928] to-[#1A2274]"
       id="about"
     >
       <div className="container mx-auto px-6 text-center max-w-3xl mb-24">
@@ -64,7 +67,7 @@ export default function About() {
         </div>
 
         {/* Logo Grid */}
-        <div className="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-6 gap-8 opacity-70 grayscale hover:grayscale-0 transition-all duration-500">
+        <div className="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-7 gap-8 opacity-70 grayscale hover:grayscale-0 transition-all duration-500 justify-center">
           {brands.map((brand, index) => (
             <Image
               priority
@@ -76,7 +79,7 @@ export default function About() {
         </div>
 
         {/* Partners Section */}
-        <div className="mt-16 p-10 bg-[#0B1046] rounded-2xl">
+        <div className="mt-24 p-10 bg-[#080d3f] rounded-2xl">
           <p className="text-center text-sm text-gray-400 mb-6 uppercase tracking-wider">
             Our Partners
           </p>
@@ -89,6 +92,49 @@ export default function About() {
                 key={index}
               />
             ))}
+          </div>
+        </div>
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-12 text-center border-t border-white/5 pt-16 my-14">
+          {/* Item 1 */}
+          <div className="flex flex-col items-center">
+            <div className="w-20 h-20 bg-[#0061FF] rounded-3xl flex items-center justify-center mb-6 shadow-lg shadow-blue-600/20">
+              <Image priority src={MilitaryTech} alt="medal" />
+            </div>
+            <h3 className="text-5xl font-bold text-amber-500 mb-2">150+</h3>
+            <p className="text-white font-bold text-lg leading-tight">
+              Brands Served
+            </p>
+            <p className="text-gray-400 text-sm mt-1">
+              Across multiple industries worldwide
+            </p>
+          </div>
+
+          {/* Item 2 */}
+          <div className="flex flex-col items-center">
+            <div className="w-20 h-20 bg-[#0061FF] rounded-3xl flex items-center justify-center mb-6 shadow-lg shadow-blue-600/20">
+              <Image priority src={CameraAlt} alt="camera" />
+            </div>
+            <h3 className="text-5xl font-bold text-amber-500 mb-2">3+</h3>
+            <p className="text-white font-bold text-lg leading-tight">
+              Years Experience
+            </p>
+            <p className="text-gray-400 text-sm mt-1">
+              Delivering creative excellence
+            </p>
+          </div>
+
+          {/* Item 3 */}
+          <div className="flex flex-col items-center">
+            <div className="w-20 h-20 bg-[#0061FF] rounded-3xl flex items-center justify-center mb-6 shadow-lg shadow-blue-600/20">
+              <Image priority src={PeopleAlt} alt="people" />
+            </div>
+            <h3 className="text-5xl font-bold text-amber-500 mb-2">350+</h3>
+            <p className="text-white font-bold text-lg leading-tight">
+              Projects Completed
+            </p>
+            <p className="text-gray-400 text-sm mt-1">
+              Collaborating for success
+            </p>
           </div>
         </div>
       </div>

@@ -15,6 +15,9 @@ import yuasa from './yuasa.svg'
 import metamorphosys from './metamorphosys.svg'
 import predikt from './predikt.svg'
 import clickMedia from './clickMedia.svg'
+import CameraAlt from './camera_alt.svg'
+import PeopleAlt from './people_alt.svg'
+import MilitaryTech from './military_tech.svg'
 
 export {
   aha,
@@ -34,4 +37,7 @@ export {
   clickMedia,
   predikt,
   metamorphosys,
+  CameraAlt,
+  PeopleAlt,
+  MilitaryTech,
 }
