@@ -1,13 +1,82 @@
+import { User } from 'lucide-react'
+
+interface TestimonialProps {
+  headline: string
+  body: string
+  name: string
+  role: string
+}
+
+function TestimonialCard({ headline, body, name, role }: TestimonialProps) {
+  return (
+    <div className="flex flex-col h-full p-8 rounded-[2.5rem] bg-[#1e2345]/60 backdrop-blur-md border border-white/10 hover:border-white/20 transition-all shadow-xl">
+      {/* Headline Quote */}
+      <h3 className="text-2xl font-bold text-white mb-6 leading-tight">
+        "{headline}"
+      </h3>
+
+      {/* Body Text */}
+      <p className="text-gray-300 text-sm leading-relaxed mb-10 flex-grow font-light">
+        {body}
+      </p>
+
+      {/* User Profile */}
+      <div className="flex items-center gap-4 mt-auto">
+        {/* Avatar Icon */}
+        <div className="w-12 h-12 bg-blue-600 rounded-full flex items-center justify-center shrink-0">
+          <User className="w-6 h-6 text-white" fill="currentColor" />
+        </div>
+
+        {/* Name & Role */}
+        <div>
+          <h4 className="font-bold text-white text-base">{name}</h4>
+          <p className="text-xs text-gray-400">{role}</p>
+        </div>
+      </div>
+    </div>
+  )
+}
+
 export default function Testimonials() {
   return (
-    <section className="py-24">
-      <div className="container mx-auto px-6 text-center max-w-4xl">
-        <h2 className="text-3xl font-semibold">What Clients Say</h2>
-        <div className="mt-12 bg-white/5 p-8 rounded-2xl">
-          <p className="italic text-gray-300">"Kolaboravis didn’t just design for us, they built with us."</p>
-          <p className="mt-4 text-orange-400">— Brand Owner</p>
+    <section className="py-24 px-6 bg-[#050B20]" id="testimonials">
+      <div className="max-w-7xl mx-auto">
+        {/* Header Section */}
+        <div className="text-center mb-16">
+          <h3 className="text-blue-600 text-sm font-bold uppercase tracking-widest mb-3">
+            TESTIMONIALS
+          </h3>
+          <h2 className="text-5xl font-bold text-amber-500 mb-4">
+            What Clients Say
+          </h2>
+          <p className="text-gray-300 text-lg font-light max-w-lg mx-auto">
+            Don't just take our word for it - hear from the brands we've helped
+            transform
+          </p>
+        </div>
+
+        {/* Grid Cards */}
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+          <TestimonialCard
+            headline="Kolaboravis didn't just design for us they built with us."
+            body="Every photo and video they delivered was usable, clean, and on-direction. They've become our go-to creative partner."
+            name="Gregory"
+            role="CEO, Lockerwear"
+          />
+          <TestimonialCard
+            headline="Kolaboravis didn't just design for us they built with us."
+            body="Every photo and video they delivered was usable, clean, and on-direction. They've become our go-to creative partner."
+            name="Leonardo Andre"
+            role="CEO & Founder 1ClickMedia"
+          />
+          <TestimonialCard
+            headline="Kolaboravis didn't just design for us they built with us."
+            body="Every photo and video they delivered was usable, clean, and on-direction. They've become our go-to creative partner."
+            name="Emily Rodriguez"
+            role="CEO YUASA Battery"
+          />
         </div>
       </div>
     </section>
-  );
+  )
 }

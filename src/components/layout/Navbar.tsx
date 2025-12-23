@@ -1,6 +1,6 @@
-import Image from "next/image";
-import Link from "next/link";
-import Logo from "@/assets/logo.png";
+import Image from 'next/image'
+import Link from 'next/link'
+import Logo from '@/assets/logo.png'
 
 export default function Navbar() {
   return (
@@ -20,7 +20,10 @@ export default function Navbar() {
           "
         >
           {/* LEFT - LOGO */}
-          <Link href="/" className="flex items-center transition-transform hover:scale-105">
+          <Link
+            href="/"
+            className="flex items-center transition-transform hover:scale-105"
+          >
             <Image
               src={Logo}
               alt="Logo"
@@ -35,27 +38,42 @@ export default function Navbar() {
           <div className="flex items-center gap-10">
             <ul className="hidden md:flex items-center gap-8 text-[14px] font-medium text-white/80">
               <li>
-                <Link href="#home" className="hover:text-white transition-all duration-300">
+                <Link
+                  href="#home"
+                  className="hover:text-white transition-all duration-300"
+                >
                   Home
                 </Link>
               </li>
               <li>
-                <Link href="#about" className="hover:text-white transition-all duration-300">
+                <Link
+                  href="#about"
+                  className="hover:text-white transition-all duration-300"
+                >
                   About
                 </Link>
               </li>
               <li>
-                <Link href="#services" className="hover:text-white transition-all duration-300">
+                <Link
+                  href="#services"
+                  className="hover:text-white transition-all duration-300"
+                >
                   Services
                 </Link>
               </li>
               <li>
-                <Link href="#projects" className="hover:text-white transition-all duration-300">
+                <Link
+                  href="#projects"
+                  className="hover:text-white transition-all duration-300"
+                >
                   Projects
                 </Link>
               </li>
               <li>
-                <Link href="#testimonials" className="hover:text-white transition-all duration-300">
+                <Link
+                  href="#testimonials"
+                  className="hover:text-white transition-all duration-300"
+                >
                   Testimonials
                 </Link>
               </li>
@@ -80,5 +98,5 @@ export default function Navbar() {
         </div>
       </div>
     </nav>
-  );
+  )
 }
