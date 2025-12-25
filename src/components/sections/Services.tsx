@@ -4,7 +4,7 @@ import Link from 'next/link'
 export default function Services() {
   return (
     <section
-      className="relative py-24 px-6 bg-[#050B20] overflow-hidden"
+      className="relative py-24 px-6 bg-[#050B20] overflow-hidden bg-[url(@/assets/images/background_expertise.png)] bg-cover"
       id="services"
     >
       {/* Background Gradients (Untuk efek ambience di belakang) */}

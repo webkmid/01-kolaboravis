@@ -48,7 +48,7 @@ export default function About() {
       id="about"
     >
       <div className="container mx-auto px-6 text-center max-w-3xl mb-24">
-        <p className="text-blue-1 font-bold text-[16px] mb-3.5">About US</p>
+        <p className="text-blue-1 font-bold text-[16px] mb-3.5">ABOUT US</p>
         <h2 className="text-spark-orange-light text-3xl font-semibold">
           Who We Are
         </h2>
@@ -60,7 +60,9 @@ export default function About() {
       </div>
       <div className="max-w-7xl mx-auto">
         <div className="text-center mb-12">
-          <h2 className="text-2xl font-bold mb-2">Trusted By Leading Brands</h2>
+          <h2 className="text-2xl font-bold mb-2 text-blue-1">
+            Trusted By Leading Brands
+          </h2>
           <p className="text-gray-500">
             We've partnered with industry leaders across multiple sectors
           </p>

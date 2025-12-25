@@ -5,7 +5,7 @@ export default function CTA() {
   return (
     <section
       id="contact"
-      className="relative py-32 px-6 bg-[#020617] overflow-hidden flex flex-col items-center justify-center text-center border-t border-white/5"
+      className="relative py-32 px-6 bg-[url(@/assets/images/background_footer.png)] bg-cover overflow-hidden flex flex-col items-center justify-center text-center border-t border-white/5"
     >
       {/* --- Abstract Background Shapes (Recreating the angled framing) --- */}
       <div className="absolute inset-0 w-full h-full pointer-events-none">
