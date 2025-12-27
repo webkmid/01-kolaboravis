@@ -36,7 +36,7 @@ export default function Navbar() {
 
           {/* RIGHT - NAVIGATION & BUTTON */}
           <div className="flex items-center gap-10">
-            <ul className="hidden md:flex items-center gap-8 text-[14px] font-medium text-white/80">
+            <ul className="hidden md:flex items-center gap-8 text-[14px] font-medium text-white/80 font-[Hanken_Grotesk]">
               <li>
                 <Link
                   href="#home"
@@ -83,6 +83,7 @@ export default function Navbar() {
             <Link
               href="#contact"
               className="
+              font-[Hanken_Grotesk]
                 bg-[#f39200] hover:bg-[#ff9d0a]
                 text-white text-[13px] font-bold uppercase tracking-wider
                 px-7 py-3

@@ -50,13 +50,13 @@ export default function Portfolio() {
       <div className="max-w-7xl mx-auto">
         {/* Header Section */}
         <div className="text-center mb-16">
-          <h3 className="text-blue-600 text-sm font-bold uppercase tracking-widest mb-3">
+          <h3 className="text-blue-600 text-sm font-bold uppercase tracking-widest mb-3 font-[Hanken_Grotesk]">
             OUR WORK
           </h3>
-          <h2 className="text-5xl font-bold text-amber-500 mb-6">
+          <h2 className="text-5xl font-bold text-amber-500 mb-6 font-[Hanken_Grotesk]">
             Selected Works
           </h2>
-          <p className="text-gray-300 text-lg font-light max-w-2xl mx-auto">
+          <p className="text-gray-300 text-lg font-light max-w-2xl mx-auto font-[Hanken_Grotesk]">
             A glimpse into the visuals and creative solutions we've crafted over
             the years.
           </p>
@@ -93,7 +93,7 @@ export default function Portfolio() {
         <div className="flex justify-center">
           <Link
             href="#"
-            className="inline-flex items-center gap-2 px-8 py-3.5 bg-amber-500 text-white font-semibold rounded-full hover:bg-amber-400 transition-all shadow-[0_4px_14px_0_rgba(245,158,11,0.39)]"
+            className="inline-flex items-center gap-2 px-8 py-3.5 bg-amber-500 text-white font-semibold rounded-full hover:bg-amber-400 transition-all shadow-[0_4px_14px_0_rgba(245,158,11,0.39)] font-[Hanken_Grotesk]"
           >
             <FileText className="w-5 h-5" />
             <span>View Full Portofolio</span>

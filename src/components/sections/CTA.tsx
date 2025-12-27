@@ -20,11 +20,11 @@ export default function CTA() {
 
       {/* --- Content --- */}
       <div className="relative z-10 max-w-4xl mx-auto">
-        <h2 className="text-5xl md:text-6xl font-bold text-white mb-6 leading-tight">
+        <h2 className="text-5xl md:text-6xl font-bold text-white mb-6 leading-tight font-[Hanken_Grotesk]">
           Ready to Start Your <br />
           Next Project?
         </h2>
-        <p className="text-gray-300 mb-12 text-lg font-light tracking-wide">
+        <p className="text-gray-300 mb-12 text-lg font-light tracking-wide font-[Hanken_Grotesk]">
           Let's bring your idea to life and start something meaningful together.
         </p>
 
@@ -32,7 +32,7 @@ export default function CTA() {
         <div className="flex justify-center mb-16">
           <Link
             href="#contact"
-            className="group flex items-center gap-3 px-8 py-4 rounded-full border border-white/10 bg-[#0B112D]/50 backdrop-blur-md text-white font-medium hover:bg-white/5 hover:border-white/20 transition-all duration-300 shadow-[0_0_30px_rgba(0,0,0,0.5)]"
+            className="group flex items-center gap-3 px-8 py-4 rounded-full border border-white/10 bg-[#0B112D]/50 backdrop-blur-md text-white font-medium hover:bg-white/5 hover:border-white/20 transition-all duration-300 shadow-[0_0_30px_rgba(0,0,0,0.5)] font-[Hanken_Grotesk]"
           >
             Let's Kolaborate
             <ArrowRight className="w-5 h-5 text-amber-500 group-hover:translate-x-1 transition-transform" />
@@ -50,7 +50,7 @@ export default function CTA() {
 
       {/* Footer Copyright (Optional, placed at very bottom) */}
       <div className="absolute bottom-6 w-full text-center">
-        <p className="text-white/20 text-xs">
+        <p className="text-white/20 text-xs font-[Hanken_Grotesk]">
           &copy; {new Date().getFullYear()} Kolaboravis Studio.
         </p>
       </div>

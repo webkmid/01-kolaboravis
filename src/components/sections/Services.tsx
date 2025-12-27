@@ -13,13 +13,13 @@ export default function Services() {
       <div className="max-w-7xl mx-auto relative z-10">
         {/* Header Section */}
         <div className="text-center mb-16">
-          <h3 className="text-blue-600 font-bold text-sm tracking-widest uppercase mb-2">
+          <h3 className="text-blue-600 font-bold text-sm tracking-widest uppercase mb-2 font-[Hanken_Grotesk]">
             OUR SERVICES
           </h3>
-          <h2 className="text-5xl font-bold text-amber-500 mb-4">
+          <h2 className="text-5xl font-bold text-amber-500 mb-4 font-[Hanken_Grotesk]">
             Our Expertise
           </h2>
-          <p className="text-gray-300 text-lg font-light">
+          <p className="text-gray-300 text-lg font-light font-[Hanken_Grotesk]">
             Transforming concepts into meaningful creative output.
           </p>
         </div>
@@ -64,16 +64,16 @@ export default function Services() {
           <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[400px] h-[200px] bg-blue-600/10 blur-[80px] rounded-full pointer-events-none" />
 
           <div className="relative z-10 flex flex-col items-center">
-            <h3 className="text-2xl md:text-3xl font-bold text-white mb-2">
+            <h3 className="text-2xl md:text-3xl font-bold text-white mb-2 font-[Hanken_Grotesk]">
               Don't see what you need? Let's Kolaborate.
             </h3>
-            <p className="text-gray-300 mb-8">
+            <p className="text-gray-300 mb-8 font-[Hanken_Grotesk]">
               We're always ready to explore custom solutions tailored to your
               unique requirements.
             </p>
             <Link
               href="#contact"
-              className="inline-flex items-center justify-center gap-2 px-8 py-3 bg-amber-500 text-white font-semibold rounded-full hover:bg-amber-400 transition-all shadow-[0_4px_14px_0_rgba(245,158,11,0.39)]"
+              className="inline-flex items-center justify-center gap-2 px-8 py-3 bg-amber-500 text-white font-semibold rounded-full hover:bg-amber-400 transition-all shadow-[0_4px_14px_0_rgba(245,158,11,0.39)] font-[Hanken_Grotesk]"
             >
               Contact Us <ArrowRight className="w-4 h-4" />
             </Link>
@@ -109,30 +109,32 @@ function ServiceCard({
       </div>
 
       {/* Title */}
-      <h3 className="text-2xl font-bold text-amber-500 mb-4 leading-tight">
+      <h3 className="text-2xl font-bold text-amber-500 mb-4 leading-tight font-[Hanken_Grotesk]">
         {title}
       </h3>
 
       {/* Description */}
-      <p className="text-gray-300 text-sm leading-relaxed mb-6 flex-grow font-light">
+      <p className="text-gray-300 text-sm leading-relaxed mb-6 flex-grow font-light font-[Hanken_Grotesk]">
         {desc}
       </p>
 
       {/* Price */}
       <div className="mb-6">
-        <h4 className="text-xl font-bold text-amber-500">Start from {price}</h4>
+        <h4 className="text-xl font-bold text-amber-500 font-[Hanken_Grotesk]">
+          Start from {price}
+        </h4>
       </div>
 
       {/* Services Include & Tags */}
       <div>
-        <p className="text-[10px] text-gray-400 uppercase tracking-widest font-semibold mb-3">
+        <p className="text-[10px] text-gray-400 uppercase tracking-widest font-semibold mb-3 font-[Hanken_Grotesk]">
           SERVICES INCLUDE
         </p>
         <div className="flex flex-wrap gap-2">
           {tags.map((tag, i) => (
             <span
               key={i}
-              className="px-4 py-1.5 bg-blue-600 text-white text-[11px] md:text-xs font-medium rounded-full shadow-sm"
+              className="px-4 py-1.5 bg-blue-600 text-white text-[11px] md:text-xs font-medium rounded-full shadow-sm font-[Hanken_Grotesk]"
             >
               {tag}
             </span>

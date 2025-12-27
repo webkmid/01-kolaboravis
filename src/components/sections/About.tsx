@@ -48,11 +48,13 @@ export default function About() {
       id="about"
     >
       <div className="container mx-auto px-6 text-center max-w-3xl mb-24">
-        <p className="text-blue-1 font-bold text-[16px] mb-3.5">ABOUT US</p>
-        <h2 className="text-spark-orange-light text-3xl font-semibold">
+        <p className="text-blue-1 font-bold text-[16px] mb-3.5 font-[Hanken_Grotesk]">
+          ABOUT US
+        </p>
+        <h2 className="text-spark-orange-light text-3xl font-semibold font-[Hanken_Grotesk]">
           Who We Are
         </h2>
-        <p className="mt-6 text-gray-300">
+        <p className="mt-6 text-gray-300 font-[Hanken_Grotesk]">
           For 3+ years and across 150+ brands in various industries, we've
           crafted visuals and creative solutions that elevate brand identity.
           Your ideas guide the vision; our expertise brings it to life.
@@ -60,10 +62,10 @@ export default function About() {
       </div>
       <div className="max-w-7xl mx-auto">
         <div className="text-center mb-12">
-          <h2 className="text-2xl font-bold mb-2 text-blue-1">
+          <h2 className="text-2xl font-bold mb-2 text-blue-1 font-[Hanken_Grotesk]">
             Trusted By Leading Brands
           </h2>
-          <p className="text-gray-500">
+          <p className="text-gray-500 font-[Hanken_Grotesk]">
             We've partnered with industry leaders across multiple sectors
           </p>
         </div>
@@ -103,10 +105,10 @@ export default function About() {
               <Image priority src={MilitaryTech} alt="medal" />
             </div>
             <h3 className="text-5xl font-bold text-amber-500 mb-2">150+</h3>
-            <p className="text-white font-bold text-lg leading-tight">
+            <p className="text-white font-bold text-lg leading-tight font-[Hanken_Grotesk]">
               Brands Served
             </p>
-            <p className="text-gray-400 text-sm mt-1">
+            <p className="text-gray-400 text-sm mt-1 font-[Hanken_Grotesk]">
               Across multiple industries worldwide
             </p>
           </div>
@@ -116,11 +118,13 @@ export default function About() {
             <div className="w-20 h-20 bg-[#0061FF] rounded-3xl flex items-center justify-center mb-6 shadow-lg shadow-blue-600/20">
               <Image priority src={CameraAlt} alt="camera" />
             </div>
-            <h3 className="text-5xl font-bold text-amber-500 mb-2">3+</h3>
-            <p className="text-white font-bold text-lg leading-tight">
+            <h3 className="text-5xl font-bold text-amber-500 mb-2 font-[Hanken_Grotesk]">
+              3+
+            </h3>
+            <p className="text-white font-bold text-lg leading-tight font-[Hanken_Grotesk]">
               Years Experience
             </p>
-            <p className="text-gray-400 text-sm mt-1">
+            <p className="text-gray-400 text-sm mt-1 font-[Hanken_Grotesk]">
               Delivering creative excellence
             </p>
           </div>
@@ -130,11 +134,13 @@ export default function About() {
             <div className="w-20 h-20 bg-[#0061FF] rounded-3xl flex items-center justify-center mb-6 shadow-lg shadow-blue-600/20">
               <Image priority src={PeopleAlt} alt="people" />
             </div>
-            <h3 className="text-5xl font-bold text-amber-500 mb-2">350+</h3>
-            <p className="text-white font-bold text-lg leading-tight">
+            <h3 className="text-5xl font-bold text-amber-500 mb-2 font-[Hanken_Grotesk]">
+              350+
+            </h3>
+            <p className="text-white font-bold text-lg leading-tight font-[Hanken_Grotesk]">
               Projects Completed
             </p>
-            <p className="text-gray-400 text-sm mt-1">
+            <p className="text-gray-400 text-sm mt-1 font-[Hanken_Grotesk]">
               Collaborating for success
             </p>
           </div>
