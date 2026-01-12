@@ -96,7 +96,7 @@ export default function Portfolio() {
             className="inline-flex items-center gap-2 px-8 py-3.5 bg-amber-500 text-white font-semibold rounded-full hover:bg-amber-400 transition-all shadow-[0_4px_14px_0_rgba(245,158,11,0.39)] font-[Hanken_Grotesk]"
           >
             <FileText className="w-5 h-5" />
-            <span>View Full Portofolio</span>
+            <span>View Full Portoflio</span>
           </Link>
         </div>
       </div>

@@ -2,7 +2,11 @@ import { Camera, Palette, Laptop, ArrowRight } from 'lucide-react'
 import Link from 'next/link'
 
 export default function Services() {
-  return (
+// Kita gunakan format yang berbeda total
+// const WhatsappLink = "https://api.whatsapp.com/send?phone=6287830618151&text=Hi%20Kolaboravis%20%F0%9F%91%8B%0AI%27m%20interested%20in%20your%20creative%20services%20and%20would%20like%20to%20discuss%20a%20project.%0AThank%20you%20%F0%9F%99%8C";  
+
+const ServiceLink = "https://tinyurl.com/DISCOVERYKV ";  
+return (
     <section
       className="relative py-24 px-6 bg-[#050B20] overflow-hidden bg-[url(@/assets/images/background_expertise.png)] bg-cover"
       id="services"
@@ -33,6 +37,8 @@ export default function Services() {
             desc="Photography and videography crafted to bring your brand story to life—whether it's catalog, thematic, or lifestyle content."
             price="4 Mio"
             tags={['Photography', 'Videography', 'Company Profile']}
+              href={ServiceLink}
+
           />
 
           {/* Card 2: Brand Identity */}
@@ -46,6 +52,8 @@ export default function Services() {
               'Creative Direction',
               'Brand Guidelines',
             ]}
+              href={ServiceLink}
+
           />
 
           {/* Card 3: Digital Creative Execution */}
@@ -55,6 +63,8 @@ export default function Services() {
             desc="Digital-first design solutions tailored for marketplaces, social media, and online brand presence."
             price="4.5 Mio"
             tags={['Social Media Design', 'Market Place', 'Digital Assets']}
+              href={ServiceLink}
+
           />
         </div>
 
@@ -92,6 +102,7 @@ interface ServiceCardProps {
   desc: string
   price: string
   tags: string[]
+  href: string
 }
 
 function ServiceCard({
@@ -100,9 +111,26 @@ function ServiceCard({
   desc,
   price,
   tags,
+  href,
 }: ServiceCardProps) {
   return (
-    <div className="flex flex-col h-full bg-[#131B2E]/60 backdrop-blur-md border border-white/5 rounded-[2rem] p-8 shadow-xl hover:border-blue-500/30 transition-all duration-300 group">
+    <Link
+      href={href}
+      target="_blank"
+      className="
+        flex flex-col h-full
+        bg-[#131B2E]/60 backdrop-blur-md
+        border border-white/5
+        rounded-[2rem]
+        p-8
+        shadow-xl
+        hover:border-blue-500/30
+        hover:-translate-y-1
+        transition-all duration-300
+        group
+        cursor-pointer
+      "
+    >
       {/* Icon Box */}
       <div className="w-14 h-14 bg-blue-600 rounded-2xl flex items-center justify-center mb-6 shadow-lg shadow-blue-900/20">
         <Icon className="w-7 h-7 text-white" strokeWidth={2} />
@@ -120,12 +148,12 @@ function ServiceCard({
 
       {/* Price */}
       <div className="mb-6">
-        <h4 className="text-xl font-bold text-amber-500 font-[Hanken_Grotesk]">
+        <h4 className="text-xl font-bold text-amber-500">
           Start from {price}
         </h4>
       </div>
 
-      {/* Services Include & Tags */}
+      {/* Tags */}
       <div>
         <p className="text-[10px] text-gray-400 uppercase tracking-widest font-semibold mb-3 font-[Hanken_Grotesk]">
           SERVICES INCLUDE
@@ -141,6 +169,6 @@ function ServiceCard({
           ))}
         </div>
       </div>
-    </div>
+    </Link>
   )
 }
