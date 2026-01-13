@@ -2,11 +2,11 @@ import { Camera, Palette, Laptop, ArrowRight } from 'lucide-react'
 import Link from 'next/link'
 
 export default function Services() {
-// Kita gunakan format yang berbeda total
-// const WhatsappLink = "https://api.whatsapp.com/send?phone=6287830618151&text=Hi%20Kolaboravis%20%F0%9F%91%8B%0AI%27m%20interested%20in%20your%20creative%20services%20and%20would%20like%20to%20discuss%20a%20project.%0AThank%20you%20%F0%9F%99%8C";  
+  // Kita gunakan format yang berbeda total
+  // const WhatsappLink = "https://api.whatsapp.com/send?phone=6287830618151&text=Hi%20Kolaboravis%20%F0%9F%91%8B%0AI%27m%20interested%20in%20your%20creative%20services%20and%20would%20like%20to%20discuss%20a%20project.%0AThank%20you%20%F0%9F%99%8C";
 
-const ServiceLink = "https://tinyurl.com/DISCOVERYKV ";  
-return (
+  const ServiceLink = 'https://tinyurl.com/DISCOVERYKV '
+  return (
     <section
       className="relative py-24 px-6 bg-[#050B20] overflow-hidden bg-[url(@/assets/images/background_expertise.png)] bg-cover"
       id="services"
@@ -37,8 +37,7 @@ return (
             desc="Photography and videography crafted to bring your brand story to life—whether it's catalog, thematic, or lifestyle content."
             price="4 Mio"
             tags={['Photography', 'Videography', 'Company Profile']}
-              href={ServiceLink}
-
+            href={ServiceLink}
           />
 
           {/* Card 2: Brand Identity */}
@@ -52,8 +51,7 @@ return (
               'Creative Direction',
               'Brand Guidelines',
             ]}
-              href={ServiceLink}
-
+            href={ServiceLink}
           />
 
           {/* Card 3: Digital Creative Execution */}
@@ -63,8 +61,7 @@ return (
             desc="Digital-first design solutions tailored for marketplaces, social media, and online brand presence."
             price="4.5 Mio"
             tags={['Social Media Design', 'Market Place', 'Digital Assets']}
-              href={ServiceLink}
-
+            href={ServiceLink}
           />
         </div>
 
@@ -129,6 +126,7 @@ function ServiceCard({
         transition-all duration-300
         group
         cursor-pointer
+        font-[Hanken_Grotesk]
       "
     >
       {/* Icon Box */}
@@ -148,9 +146,7 @@ function ServiceCard({
 
       {/* Price */}
       <div className="mb-6">
-        <h4 className="text-xl font-bold text-amber-500">
-          Start from {price}
-        </h4>
+        <h4 className="text-xl font-bold text-amber-500">Start from {price}</h4>
       </div>
 
       {/* Tags */}

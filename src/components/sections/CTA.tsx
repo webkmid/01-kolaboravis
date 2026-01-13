@@ -2,12 +2,12 @@ import { Phone, Mail, Instagram, MapPin, ArrowRight } from 'lucide-react'
 import Link from 'next/link'
 
 export default function CTA() {
-const formLink = "https://tinyurl.com/DISCOVERYKV";  
+  const formLink = 'https://tinyurl.com/DISCOVERYKV'
 
   return (
     <section
       id="contact"
-      className="relative py-32 px-6 bg-[url(@/assets/images/background_footer.png)] bg-cover overflow-hidden flex flex-col items-center justify-center text-center border-t border-white/5"
+      className="relative py-32 px-6 bg-[url(@/assets/images/background_footer.png)] bg-cover overflow-hidden flex flex-col items-center justify-center text-center border-t border-white/5 font-[Hanken_Grotesk]"
     >
       {/* --- Abstract Background Shapes (Recreating the angled framing) --- */}
       <div className="absolute inset-0 w-full h-full pointer-events-none">
@@ -44,9 +44,18 @@ const formLink = "https://tinyurl.com/DISCOVERYKV";
 
         {/* Social Icons Row */}
         <div className="flex justify-center gap-6 md:gap-8">
-          <SocialIcon icon={Phone} href="https://api.whatsapp.com/send?phone=6285128067905&text=Hi%20Kolaboravis%20%F0%9F%91%8B%0AI%27m%20interested%20in%20your%20creative%20services%20and%20would%20like%20to%20discuss%20a%20project.%0AThank%20you%20%F0%9F%99%8C" />
-          <SocialIcon icon={Mail} href="mailto:workwith.kolaboravis@gmail.com" />
-          <SocialIcon icon={Instagram} href="https://www.instagram.com/kolaboravis/"/>
+          <SocialIcon
+            icon={Phone}
+            href="https://api.whatsapp.com/send?phone=6285128067905&text=Hi%20Kolaboravis%20%F0%9F%91%8B%0AI%27m%20interested%20in%20your%20creative%20services%20and%20would%20like%20to%20discuss%20a%20project.%0AThank%20you%20%F0%9F%99%8C"
+          />
+          <SocialIcon
+            icon={Mail}
+            href="mailto:workwith.kolaboravis@gmail.com"
+          />
+          <SocialIcon
+            icon={Instagram}
+            href="https://www.instagram.com/kolaboravis/"
+          />
           {/* <SocialIcon icon={MapPin} href="#" /> */}
         </div>
       </div>
@@ -73,7 +82,7 @@ function SocialIcon({
     <a
       href={href}
       className="w-14 h-14 rounded-full border border-white/10 bg-white/5 backdrop-blur-sm flex items-center justify-center group hover:border-amber-500/50 hover:bg-amber-500/10 transition-all duration-300 shadow-lg relative overflow-hidden"
-      target='_blank'
+      target="_blank"
     >
       {/* Subtle shine effect on hover */}
       <div className="absolute inset-0 bg-gradient-to-tr from-white/10 to-transparent opacity-0 group-hover:opacity-100 transition-opacity" />

@@ -5,15 +5,13 @@ import HeroImage from '@/assets/hero-masonry.png'
 
 export default function Hero() {
   return (
-    <section className="relative w-full bg-[url(@/assets/images/background_hero.png)] bg-cover bg-center overflow-hidden min-h-[600px] lg:min-h-[702px] flex items-stretch">
+    <section className="relative w-full bg-[url(@/assets/images/background_hero.png)] bg-cover bg-center overflow-hidden min-h-[600px] lg:min-h-[702px] flex items-stretch font-[Hanken_Grotesk]">
       {/* Container Utama */}
       <div className="relative w-full max-w-[1440px] mx-auto flex flex-col lg:flex-row items-center px-6 lg:px-0">
-        
         {/* Background Glow */}
         <div className="absolute top-[-5%] left-[-2%] w-[500px] h-[500px] rounded-full bg-blue-900/20 blur-[120px] pointer-events-none z-0" />
 
         <div className="grid grid-cols-1 lg:grid-cols-2 w-full h-full items-center">
-          
           {/* IMAGE CONTENT: Muncul pertama di HP (order-1) */}
           <div className="relative lg:absolute lg:top-0 lg:right-0 lg:bottom-0 z-10 w-full lg:w-[50%] h-[350px] md:h-[500px] lg:h-full overflow-hidden order-1 lg:order-2">
             <div className="relative w-full h-full">
@@ -38,7 +36,8 @@ export default function Hero() {
             </h1>
 
             <p className="mt-8 text-lg md:text-xl text-slate-400 font-light max-w-[420px] leading-relaxed">
-              A creative studio that helps brands think deeper and visualize better.
+              A creative studio that helps brands think deeper and visualize
+              better.
             </p>
 
             <div className="mt-10 flex flex-wrap gap-4">
@@ -48,7 +47,10 @@ export default function Hero() {
                 className="group flex items-center gap-2 bg-[#f48c06] hover:bg-[#ff9d0a] text-white px-8 py-4 rounded-full font-semibold transition-all shadow-[0_10px_30px_rgba(244,140,6,0.3)]"
               >
                 Let's Kolaborate
-                <ArrowRight size={20} className="group-hover:translate-x-1 transition-transform" />
+                <ArrowRight
+                  size={20}
+                  className="group-hover:translate-x-1 transition-transform"
+                />
               </a>
 
               <Link
@@ -59,8 +61,6 @@ export default function Hero() {
               </Link>
             </div>
           </div>
-        </div>
-
         </div>
       </div>
     </section>
