@@ -27,7 +27,7 @@ export default function Hero() {
 
           {/* TEXT CONTENT: Muncul kedua di HP (order-2) */}
           <div className="z-20 py-12 lg:py-20 lg:pl-20 pr-6 lg:pr-0 order-2 lg:order-1">
-            <h1 className="text-5xl md:text-7xl lg:text-[80px] font-bold leading-[1] lg:leading-[0.95] tracking-tight text-white">
+            <h1 className="text-5xl md:text-7xl lg:text-[65px] font-bold leading-[1] lg:leading-[0.95] tracking-tight text-white">
               Your Ideas.
               <br />
               Our Vision.
@@ -35,7 +35,7 @@ export default function Hero() {
               <span className="text-[#f48c06]">One Collaboration.</span>
             </h1>
 
-            <p className="mt-8 text-lg md:text-xl text-slate-400 font-light max-w-[420px] leading-relaxed">
+            <p className="mt-8 text-lg text-white md:text-xl text-slate-400 font-light max-w-[420px] leading-relaxed">
               A creative studio that helps brands think deeper and visualize
               better.
             </p>

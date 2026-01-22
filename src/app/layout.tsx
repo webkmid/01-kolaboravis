@@ -2,6 +2,17 @@ import './globals.css'
 import Navbar from '@/components/layout/Navbar'
 import Footer from '@/components/layout/Footer'
 import Script from 'next/script'
+// 1. Import font dari next/font/google
+import { Hanken_Grotesk } from 'next/font/google'
+
+// 2. Konfigurasi font
+const hankenGrotesk = Hanken_Grotesk({
+  subsets: ['latin'],
+  display: 'swap',
+  // Masukkan weights yang kamu pakai di Figma (misal: 400, 600 untuk semibold, 700)
+  weight: ['400', '500', '600', '700', '800', '900'],
+  variable: '--font-hanken', // Ini akan menjadi CSS Variable
+})
 
 export const metadata = {
   title: 'Kolaboravis – Creative Studio',
@@ -14,9 +25,8 @@ export default function RootLayout({
   children: React.ReactNode
 }) {
   return (
-    <html lang="en" className="scroll-smooth">
+    <html lang="en" className={`scroll-smooth ${hankenGrotesk.variable}`}>
       <head>
-        {/* Meta / Facebook Pixel */}
         <Script id="meta-pixel" strategy="afterInteractive">
           {`
             !function(f,b,e,v,n,t,s)
@@ -33,7 +43,8 @@ export default function RootLayout({
         </Script>
       </head>
 
-      <body className="bg-[#0A1233] text-white">
+      {/* 3. Tambahkan font-hanken ke body agar jadi font default */}
+      <body className="bg-[#0A1233] text-white font-hanken">
         <Navbar />
         {children}
         {/* <Footer /> */}

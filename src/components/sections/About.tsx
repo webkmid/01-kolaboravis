@@ -15,9 +15,9 @@ import {
   ot,
   panama,
   PeopleAlt,
-  predikt,
   snickers,
   sukiya,
+  Xander,
   yuasa,
 } from '@/assets/icons'
 import Image from 'next/image'
@@ -40,7 +40,7 @@ export default function About() {
     panama,
   ]
 
-  const partners = [clickMedia, metamorphosys, predikt]
+  const partners = [clickMedia, metamorphosys, Xander]
 
   return (
     <section

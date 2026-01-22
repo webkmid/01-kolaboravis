@@ -60,23 +60,24 @@ export default function Testimonials() {
         {/* Grid Cards */}
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
           <TestimonialCard
-            headline="Kolaboravis didn't just design for us they built with us."
-            body="Every photo and video they delivered was usable, clean, and on-direction. They've become our go-to creative partner."
+            headline="Kolaboravis didn’t just design for us, they grew with us."
+            body="From our early days, Kolaboravis helped shape a consistent and mature visual identity. They felt more like a long-term creative partner than just an agency."
             name="Gregory"
-            role="CEO, Lockerwear"
+            role="CEO of Lockerwear Sports"
+          />
+         <TestimonialCard
+            headline="They completely elevated how our brand looks and feels."
+            body="Our visuals used to feel ordinary and unfocused. Kolaboravis brought clarity and refinement that made the brand stand out with confidence."
+            name="Jessica"
+            role="Owner of Eatinq"
           />
           <TestimonialCard
-            headline="Kolaboravis didn't just design for us they built with us."
-            body="Every photo and video they delivered was usable, clean, and on-direction. They've become our go-to creative partner."
+            headline="What we imagined is exactly what they delivered."
+            body="Kolaboravis translated our ideas into real, well-executed production. The process was smooth, professional, and the results met our expectations."
             name="Leonardo Andre"
             role="CEO & Founder 1ClickMedia"
           />
-          <TestimonialCard
-            headline="Kolaboravis didn't just design for us they built with us."
-            body="Every photo and video they delivered was usable, clean, and on-direction. They've become our go-to creative partner."
-            name="Emily Rodriguez"
-            role="CEO YUASA Battery"
-          />
+
         </div>
       </div>
     </section>
