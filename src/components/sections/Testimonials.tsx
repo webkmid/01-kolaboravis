@@ -65,7 +65,7 @@ export default function Testimonials() {
             name="Gregory"
             role="CEO of Lockerwear Sports"
           />
-         <TestimonialCard
+          <TestimonialCard
             headline="They completely elevated how our brand looks and feels."
             body="Our visuals used to feel ordinary and unfocused. Kolaboravis brought clarity and refinement that made the brand stand out with confidence."
             name="Jessica"
@@ -74,10 +74,9 @@ export default function Testimonials() {
           <TestimonialCard
             headline="What we imagined is exactly what they delivered."
             body="Kolaboravis translated our ideas into real, well-executed production. The process was smooth, professional, and the results met our expectations."
-            name="Leonardo Andre"
-            role="CEO & Founder 1ClickMedia"
+            name="Sasa"
+            role="Owner of MOOI Cake"
           />
-
         </div>
       </div>
     </section>
