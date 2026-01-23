@@ -71,13 +71,14 @@ export default function About() {
         </div>
 
         {/* Logo Grid */}
-        <div className="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-7 gap-8 opacity-70 grayscale hover:grayscale-0 transition-all duration-500 justify-center">
+        <div className="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-7 gap-8 opacity-70 grayscale hover:grayscale-0 transition-all duration-500 justify-center items-center justify-items-center">
           {brands.map((brand, index) => (
             <Image
               priority
               src={brand}
               alt="Follow us on Twitter"
               key={index}
+              className="justify-center"
             />
           ))}
         </div>
@@ -94,6 +95,7 @@ export default function About() {
                 src={partners}
                 alt="Follow us on Twitter"
                 key={index}
+                className="w-35"
               />
             ))}
           </div>

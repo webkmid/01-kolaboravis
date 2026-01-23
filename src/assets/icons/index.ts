@@ -18,7 +18,7 @@ import clickMedia from './clickMedia.svg'
 import CameraAlt from './camera_alt.svg'
 import PeopleAlt from './people_alt.svg'
 import MilitaryTech from './military_tech.svg'
-import Xander from './xander.svg'
+import Xander from './xander.png'
 
 export {
   aha,
