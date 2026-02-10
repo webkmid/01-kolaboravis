@@ -7,7 +7,7 @@ interface CTAProps {
 
 export default function CTA({ isContactPage = false }: CTAProps) {  
   const formLink = 'https://tinyurl.com/DISCOVERYKV'
-  const WhatsappLink = "https://api.whatsapp.com/send?phone=6287830618151&text=Hi%20Kolaboravis%20%F0%9F%91%8B%0AI%27m%20interested%20in%20your%20creative%20services%20and%20would%20like%20to%20discuss%20a%20project.%0AThank%20you%20%F0%9F%99%8C";
+  const WhatsappLink = "https://api.whatsapp.com/send?phone=6285128067905&text=Hi%20Kolaboravis%20%F0%9F%91%8B%0AI%27m%20interested%20in%20your%20creative%20services%20and%20would%20like%20to%20discuss%20a%20project.%0AThank%20you%20%F0%9F%99%8C";
 
   // Tentukan link berdasarkan kondisi
   const buttonLink = isContactPage 
