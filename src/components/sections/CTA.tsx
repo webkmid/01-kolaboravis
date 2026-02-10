@@ -1,8 +1,19 @@
 import { Phone, Mail, Instagram, MapPin, ArrowRight } from 'lucide-react'
 import Link from 'next/link'
 
-export default function CTA() {
+interface CTAProps {
+  isContactPage?: boolean;
+}
+
+export default function CTA({ isContactPage = false }: CTAProps) {  
   const formLink = 'https://tinyurl.com/DISCOVERYKV'
+  const WhatsappLink = "https://api.whatsapp.com/send?phone=6287830618151&text=Hi%20Kolaboravis%20%F0%9F%91%8B%0AI%27m%20interested%20in%20your%20creative%20services%20and%20would%20like%20to%20discuss%20a%20project.%0AThank%20you%20%F0%9F%99%8C";
+
+  // Tentukan link berdasarkan kondisi
+  const buttonLink = isContactPage 
+    ? WhatsappLink 
+    : formLink;
+
 
   return (
     <section
@@ -33,7 +44,7 @@ export default function CTA() {
         {/* CTA Button (Glassmorphism Style) */}
         <div className="flex justify-center mb-16">
           <Link
-            href={formLink}
+            href={buttonLink}
             target="_blank"
             className="inline-flex items-center justify-center gap-2 px-12 py-5 bg-amber-500 text-white font-semibold rounded-full hover:bg-amber-400 transition-all shadow-[0_4px_14px_0_rgba(245,158,11,0.39)]"
           >
