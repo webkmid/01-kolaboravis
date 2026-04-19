@@ -12,7 +12,7 @@ export default function CTA({ isContactPage = false }: CTAProps) {
   // Tentukan link berdasarkan kondisi
   const buttonLink = isContactPage 
     ? WhatsappLink 
-    : formLink;
+    : WhatsappLink;
 
 
   return (
