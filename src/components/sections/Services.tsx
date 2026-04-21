@@ -33,7 +33,7 @@ export default function Services() {
           {/* Card 1: Visual Production */}
           <ServiceCard
             icon={Camera}
-            title="Visual Production"
+            title="Photography & Videography"
             desc="Photography and videography crafted to bring your brand story to life—whether it's catalog, thematic, or lifestyle content."
             price="4 Mio"
             tags={['Photography', 'Videography', 'Company Profile']}
@@ -47,7 +47,7 @@ export default function Services() {
             desc="Strategic visual identity systems that define who you are and how your audience remembers you."
             price="5 Mio"
             tags={[
-              'Brand & Visual Identity',
+              'Logo',
               'Creative Direction',
               'Brand Guidelines',
             ]}
@@ -57,10 +57,10 @@ export default function Services() {
           {/* Card 3: Digital Creative Execution */}
           <ServiceCard
             icon={Laptop}
-            title="Digital Creative Execution"
-            desc="Digital-first design solutions tailored for marketplaces, social media, and online brand presence."
-            price="4.5 Mio"
-            tags={['Social Media Design', 'Market Place', 'Digital Assets']}
+            title="Social Media Management"
+            desc="Digital-first design solutions tailored for social media and online brand presence."
+            price="6.5 Mio"
+            tags={['Social Media Design', 'Content Creation', 'Short Video Creation']}
             href={ServiceLink}
           />
         </div>
@@ -152,7 +152,7 @@ function ServiceCard({
       {/* Tags */}
       <div>
         <p className="text-[10px] text-gray-400 uppercase tracking-widest font-semibold mb-3 font-[Hanken_Grotesk]">
-          SERVICES INCLUDE
+          SERVICES
         </p>
         <div className="flex flex-wrap gap-2">
           {tags.map((tag, i) => (
